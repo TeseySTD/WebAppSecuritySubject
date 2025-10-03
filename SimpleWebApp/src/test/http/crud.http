@@ -1,0 +1,57 @@
+###
+
+### GET ALL BOOKS
+GET http://localhost:8080/api/v1/books
+
+###
+
+### GET ONE BOOK
+GET http://localhost:8080/api/v1/books/2
+
+###
+
+### DELETE ONE BOOK
+DELETE http://localhost:8080/api/v1/books/3
+
+###
+
+### CREATE ONE BOOK
+POST http://localhost:8080/api/v1/books
+Content-Type: application/json
+
+{
+  "title": "Кобзар",
+  "author": "Тарас Шевченко",
+  "genre": "Поезія"
+}
+
+###
+
+### UPDATE ONE BOOK
+PUT http://localhost:8080/api/v1/books
+Content-Type: application/json
+
+{
+  "id": "2",
+  "title": "Кобзар (оновлений)",
+  "author": "Тарас Шевченко",
+  "genre": "Поезія"
+}
+###
+
+### GET HELLO FROM LIB TO USER
+GET http://localhost:8080/api/v1/books/lib/user
+
+###
+
+### GET HELLO FROM LIB TO ADMIN
+GET http://localhost:8080/api/v1/books/lib/admin
+
+###
+
+### GET HELLO FROM LIB TO UNKNOWN
+GET http://localhost:8080/api/v1/books/lib/unknown
+
+###
+
+###

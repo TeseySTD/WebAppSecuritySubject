@@ -21,27 +21,42 @@ public class BookRestController {
     private final BookService service;
 
     @GetMapping
-    public List<Book> getBooks(){
+    public List<Book> getBooks() {
         return service.getAll();
     }
 
     @GetMapping("/{id}")
-    public Book getOne(@PathVariable String id){
+    public Book getOne(@PathVariable String id) {
         return service.getById(id);
     }
 
     @DeleteMapping("/{id}")
-    public void deleteOne(@PathVariable String id){
+    public void deleteOne(@PathVariable String id) {
         service.deleteById(id);
     }
 
     @PostMapping
-    public Book createBook(@RequestBody Book book){
+    public Book createBook(@RequestBody Book book) {
         return service.createBook(book);
     }
 
     @PutMapping
-    public Book updateBook(@RequestBody Book book){
+    public Book updateBook(@RequestBody Book book) {
         return service.updateBook(book);
+    }
+
+    @GetMapping("/lib/user")
+    public String libUser() {
+        return "Hello from books library to User!";
+    }
+
+    @GetMapping("lib/admin")
+    public String libAdmin() {
+        return "Hello from books library to Admin!";
+    }
+
+    @GetMapping("lib/unknown")
+    public String libUnknown() {
+        return "Hello from books library to Unknown!";
     }
 }
