@@ -1,11 +1,11 @@
-package edu.skoreiko.simplewebapp;
+package edu.skoreiko.simplewebapp.config;
 
 /**
  * @author Rout
  * @version 1.0.0
  * @project SimpleWebApp
  * @class SecurityConfig
- * @since 04.10.2025 - 14.39
+ * @since 07.11.2025 - 20.39
  */
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
