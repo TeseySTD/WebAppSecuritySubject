@@ -7,6 +7,8 @@ import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
 
+import static edu.skoreiko.simplewebapp.book.BookRestController.basePath;
+
 /**
  * @author Rout
  * @version 1.0.0
@@ -16,9 +18,10 @@ import java.util.List;
  */
 
 @RestController
-@RequestMapping("/api/v1/books")
+@RequestMapping(basePath)
 @AllArgsConstructor
 public class BookRestController {
+    public static final String basePath = "/api/v1/books";
 
     private final BookService service;
 
