@@ -17,7 +17,7 @@ import org.springframework.data.annotation.Id;
 @AllArgsConstructor
 @Builder
 @ToString
-public class Book {
+public class Book extends AuditMetaData {
     @Id
     private String id;
     private String title;
