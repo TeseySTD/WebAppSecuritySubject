@@ -55,6 +55,9 @@ public class BookRestController {
         return "Hello from books library to Admin!";
     }
 
+    @GetMapping("lib/superadmin")
+    public String libSuperadmin(){return "Hello from books library to Superadmin!";}
+
     @GetMapping("lib/unknown")
     public String libUnknown() {
         return "Hello from books library to Unknown!";
